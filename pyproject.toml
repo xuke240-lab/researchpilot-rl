@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchpilot-rl"
+version = "0.1.0"
+description = "Reproducible Mini-LLM and budgeted retrieval-tool PPO experiments"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.2", "numpy", "scikit-learn", "scipy", "pyyaml", "fastapi", "uvicorn", "httpx", "matplotlib", "pandas", "pyarrow"]
+
+[project.optional-dependencies]
+llm = ["transformers>=4.45,<5", "peft", "accelerate", "sentence-transformers", "faiss-cpu"]
+test = ["pytest", "nbformat"]
+
+[tool.setuptools.packages.find]
+include = ["src*", "mini_llm*", "researchpilot_rl*", "experiments*", "demo*", "competition*", "teaching*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+researchpilot_rl = ["data/*.json", "data/*.jsonl", "eval/benchmark.jsonl"]
+teaching = ["*.json", "days/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "researchpilot_rl/tests"]
+addopts = "-ra"

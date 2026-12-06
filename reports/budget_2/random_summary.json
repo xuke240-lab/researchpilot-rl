@@ -1,0 +1,17 @@
+{
+  "correct": 0.18,
+  "f1": 0.18,
+  "calls": 1.66,
+  "citation_precision": 0.18,
+  "evidence_recall": 0.18,
+  "budget_violation": 0.0,
+  "tool_errors": 0.0,
+  "count": 100,
+  "success_at_budget": 0.18,
+  "budget": 2,
+  "p90_latency_seconds": 0.0005249800000456163,
+  "recall_at_5": 1.0,
+  "policy": "random",
+  "split": "test",
+  "qa_sha256": "03020744480913b3c6e867519f1a5bdb4344c074c44532f4739d56e4523e5017"
+}

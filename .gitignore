@@ -5,3 +5,15 @@ __pycache__/
 /data/
 checkpoints/
 .env
+
+# Training weights stay local; measured JSON/CSV reports remain versioned.
+*.pt
+*.safetensors
+*.bin
+*.pkl
+*.egg-info/
+build/
+dist/
+.ruff_cache/
+/experiments/*/adapter/
+/experiments/*/preference_adapter/

@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "dtype": "torch.float64",
+  "device": "cpu",
+  "errors": [
+    {
+      "manual_max_error": 0.0,
+      "finite_relative_error": 1.2299703459646688e-10
+    },
+    {
+      "manual_max_error": 0.0,
+      "finite_relative_error": 1.3218197905787784e-10
+    },
+    {
+      "manual_max_error": 0.0,
+      "finite_relative_error": 9.991069113324247e-11
+    },
+    {
+      "manual_max_error": 0.0,
+      "finite_relative_error": 8.563738425601186e-11
+    }
+  ],
+  "passed": true
+}

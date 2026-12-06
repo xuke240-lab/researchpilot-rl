@@ -1,0 +1,6 @@
+Processing d:\toolforstudy\ai-project\researchpilot-rl\data\dist\researchpilot_rl-0.1.0-py3-none-any.whl
+Installing collected packages: researchpilot-rl
+Successfully installed researchpilot-rl-0.1.0
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: D:\ToolForStudy\AI-Project\researchpilot-rl\data\package-check\Scripts\python.exe -m pip install --upgrade pip

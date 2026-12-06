@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "steps": 20,
+  "accumulation": 1,
+  "device": "cuda",
+  "base_model": "data/models/qwen",
+  "train_count": 250,
+  "validation_count": 50,
+  "trainable_parameters": 540672,
+  "total_parameters": 494573440,
+  "initial_val_loss": 0.5457885593175889,
+  "final_val_loss": 0.005033453402575105,
+  "peak_cuda_bytes": 1263671296,
+  "seconds": 7.6259732999999414,
+  "data_sha256": "63e838c0f14ddf05707bf0c0b09b109c577d54cf57a6643336c7a6e63278ff1f",
+  "limitation": "Templated local tool-call schema task, not general tool-use reasoning."
+}

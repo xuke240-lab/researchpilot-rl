@@ -1,0 +1,9 @@
+{
+  "steps": 20,
+  "seed": 42,
+  "beta": 0.1,
+  "reference": "SFT adapter merged into frozen base; new DPO adapter disabled for reference logp",
+  "base_adapter": "experiments/sft_run01/adapter",
+  "final_loss": 0.5024453401565552,
+  "limitation": "20-step minimal DPO experiment on rule-generated preferences; no capability improvement claim."
+}

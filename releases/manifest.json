@@ -1,0 +1,44 @@
+{
+  "qa_sha256": "03020744480913b3c6e867519f1a5bdb4344c074c44532f4739d56e4523e5017",
+  "corpus_sha256": "352509291ef83d377ef0df5d42a094df2cd85e7021754f7145bdd26375477395",
+  "sft_sha256": "63e838c0f14ddf05707bf0c0b09b109c577d54cf57a6643336c7a6e63278ff1f",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "policy_config": {
+    "seed": 42,
+    "updates": 80,
+    "rollout_steps": 256,
+    "epochs": 4,
+    "minibatch": 64,
+    "learning_rate": 0.0005,
+    "hidden": 64,
+    "entropy_coef": 0.01,
+    "include_history": true,
+    "budget": 8,
+    "reward": {
+      "correctness": 1.0,
+      "grounding": 0.3,
+      "tool_cost": 0.03,
+      "invalid": 0.15
+    }
+  },
+  "model_revisions": {
+    "qwen": {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "local_dir": "data/models/qwen"
+    },
+    "minilm": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "local_dir": "data/models/minilm"
+    }
+  },
+  "eval_sha256": "b88df19c2afb59a6d1631ec4c69876c6a6111c9747afc89333407ce82fe7e48f",
+  "public_release_created": false,
+  "code_commit": "Set after implementation commit; source hash below freezes code independently",
+  "source_tree_sha256": "9256ebb9eb29694a19e85f18bc24a5f8b75d6ffe11b80158a92405cb56fb12ba"
+}

@@ -1,0 +1,17 @@
+{
+  "config": {
+    "seed": 43,
+    "epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "hidden_size": 128,
+    "validation_size": 10000
+  },
+  "device": "cuda",
+  "split_seed": 31415,
+  "test": {
+    "loss": 0.14137145524024963,
+    "accuracy": 0.9597,
+    "count": 10000
+  }
+}

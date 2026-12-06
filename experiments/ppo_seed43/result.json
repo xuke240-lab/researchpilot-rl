@@ -1,0 +1,26 @@
+{
+  "config": {
+    "seed": 43,
+    "updates": 80,
+    "rollout_steps": 256,
+    "epochs": 4,
+    "minibatch": 64,
+    "learning_rate": 0.0005,
+    "hidden": 64,
+    "entropy_coef": 0.01,
+    "include_history": true,
+    "budget": 8,
+    "reward": {
+      "correctness": 1.0,
+      "grounding": 0.3,
+      "tool_cost": 0.03,
+      "invalid": 0.15
+    }
+  },
+  "seconds": 19.121149800000012,
+  "train_questions": 120,
+  "validation_questions": 40,
+  "selection": "best validation return; test split never used for checkpoint selection",
+  "qa_sha256": "03020744480913b3c6e867519f1a5bdb4344c074c44532f4739d56e4523e5017",
+  "best_validation_score": 1.20625
+}

@@ -1,0 +1,136 @@
+{
+  "lint": {
+    "command": [
+      "C:\\Users\\xuke2\\anaconda3\\envs\\research-rl\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "mini_llm",
+      "researchpilot_rl",
+      "teaching",
+      "competition",
+      "experiments",
+      "demo",
+      "src/train",
+      "--select",
+      "F"
+    ],
+    "returncode": 0,
+    "log": "reports/lint.log"
+  },
+  "tests": {
+    "command": [
+      "C:\\Users\\xuke2\\anaconda3\\envs\\research-rl\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "--junitxml=reports/test-results.xml"
+    ],
+    "returncode": 0,
+    "log": "reports/pytest.log"
+  },
+  "dependencies": {
+    "command": [
+      "C:\\Users\\xuke2\\anaconda3\\envs\\research-rl\\python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "returncode": 0,
+    "log": "reports/pip_check.log"
+  },
+  "teaching": {
+    "command": [
+      "C:\\Users\\xuke2\\anaconda3\\envs\\research-rl\\python.exe",
+      "-m",
+      "teaching.audit"
+    ],
+    "returncode": 0,
+    "log": "reports/teaching_audit.log"
+  },
+  "docker_http": {
+    "health": {
+      "status": "ok",
+      "documents": 145,
+      "dense": false,
+      "ppo_loaded": false,
+      "answerer": "metadata_extractive_v1"
+    },
+    "actual": "2017",
+    "expected": "2017",
+    "answer_matches": true,
+    "trace_retrieved": true,
+    "calls": 3,
+    "fixed_100_eval": {
+      "correct": 1.0,
+      "f1": 1.0,
+      "calls": 3.2,
+      "citation_precision": 1.0,
+      "evidence_recall": 1.0,
+      "budget_violation": 0.0,
+      "tool_errors": 0.0,
+      "count": 100,
+      "success_at_budget": 1.0,
+      "budget": 8,
+      "p90_latency_seconds": 0.0010381045999565686,
+      "recall_at_5": 1.0
+    }
+  },
+  "wheel_build": {
+    "command": [
+      "C:\\Users\\xuke2\\anaconda3\\envs\\research-rl\\python.exe",
+      "-m",
+      "pip",
+      "wheel",
+      "--no-deps",
+      "--no-build-isolation",
+      "--wheel-dir",
+      "data/dist",
+      "."
+    ],
+    "returncode": 0,
+    "log": "reports/wheel_build.log"
+  },
+  "isolated_venv": {
+    "command": [
+      "C:\\Users\\xuke2\\anaconda3\\envs\\research-rl\\python.exe",
+      "-m",
+      "venv",
+      "--system-site-packages",
+      "D:\\ToolForStudy\\AI-Project\\researchpilot-rl\\data\\package-check"
+    ],
+    "returncode": 0,
+    "log": "reports/venv.log"
+  },
+  "wheel_install": {
+    "command": [
+      "D:\\ToolForStudy\\AI-Project\\researchpilot-rl\\data\\package-check\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "install",
+      "--no-deps",
+      "--force-reinstall",
+      "D:\\ToolForStudy\\AI-Project\\researchpilot-rl\\data\\dist\\researchpilot_rl-0.1.0-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "log": "reports/wheel_install.log"
+  },
+  "installed_outside_checkout": {
+    "command": [
+      "D:\\ToolForStudy\\AI-Project\\researchpilot-rl\\data\\package-check\\Scripts\\python.exe",
+      "-I",
+      "-c",
+      "import json\nfrom researchpilot_rl.io import DATA, read_jsonl\nfrom demo.app import ask\nfrom experiments.gradcheck import run\nrow = next(x for x in read_jsonl(DATA/'qa.jsonl') if x['split']=='test')\nassert ask(row['question'])['answer'] == row['answer']\nassert run()['passed']\nprint(json.dumps({'installed_demo':'passed','installed_gradcheck':'passed'}))"
+    ],
+    "returncode": 0,
+    "log": "reports/installed_check.log"
+  },
+  "scope": {
+    "docker": "Actual clean Linux CPU image build and HTTP smoke/eval",
+    "venv": "Isolated interpreter and installed wheel; shares preinstalled ML dependencies (not a fresh GPU dependency rebuild)",
+    "learner_understanding": "Not inferred or graded by automation",
+    "competition": "Synthetic smoke only; no official submission"
+  },
+  "test_count": 46,
+  "all_required_passed": true
+}

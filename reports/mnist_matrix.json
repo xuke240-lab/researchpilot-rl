@@ -1,0 +1,53 @@
+[
+  {
+    "config": {
+      "seed": 42,
+      "epochs": 3,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "hidden_size": 128,
+      "validation_size": 10000
+    },
+    "device": "cuda",
+    "split_seed": 31415,
+    "test": {
+      "loss": 0.1391501492023468,
+      "accuracy": 0.9587,
+      "count": 10000
+    }
+  },
+  {
+    "config": {
+      "seed": 43,
+      "epochs": 3,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "hidden_size": 128,
+      "validation_size": 10000
+    },
+    "device": "cuda",
+    "split_seed": 31415,
+    "test": {
+      "loss": 0.14137145524024963,
+      "accuracy": 0.9597,
+      "count": 10000
+    }
+  },
+  {
+    "config": {
+      "seed": 44,
+      "epochs": 3,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "hidden_size": 128,
+      "validation_size": 10000
+    },
+    "device": "cuda",
+    "split_seed": 31415,
+    "test": {
+      "loss": 0.14407149963378907,
+      "accuracy": 0.9569,
+      "count": 10000
+    }
+  }
+]

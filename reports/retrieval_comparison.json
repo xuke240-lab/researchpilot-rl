@@ -1,0 +1,17 @@
+[
+  {
+    "retriever": "BM25",
+    "answerable_questions": 90,
+    "recall_at_5": 1.0
+  },
+  {
+    "retriever": "MiniLM+FAISS",
+    "answerable_questions": 90,
+    "recall_at_5": 0.9888888888888889
+  },
+  {
+    "retriever": "Hybrid RRF",
+    "answerable_questions": 90,
+    "recall_at_5": 1.0
+  }
+]

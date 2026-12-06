@@ -1,0 +1,81 @@
+{
+  "device": "cuda",
+  "results": [
+    {
+      "prompt": "The king",
+      "cache": false,
+      "seconds": 0.8911753000002136,
+      "tokens_per_second": 53.861456887313295,
+      "sample": "The king\r\nTo more be disil of the more sir, and sir\r\nThe was better, and was betters a"
+    },
+    {
+      "prompt": "The king",
+      "cache": true,
+      "seconds": 1.1141497999997227,
+      "tokens_per_second": 43.08217799797832,
+      "sample": "The king\r\nTo more be disil of the more sir, and sir\r\nThe was better, and was betters a",
+      "greedy_equal": true
+    },
+    {
+      "prompt": "What is love?",
+      "cache": false,
+      "seconds": 0.9171840999997585,
+      "tokens_per_second": 52.334095194206526,
+      "sample": "What is love?\r\n\r\nCOROLIUS.\r\nThe wall, sir, sir, and sir, and but sir, and sir, and but sir\r\nThe wore s"
+    },
+    {
+      "prompt": "What is love?",
+      "cache": true,
+      "seconds": 0.9078791000001729,
+      "tokens_per_second": 52.87047581554731,
+      "sample": "What is love?\r\n\r\nCOROLIUS.\r\nThe wall, sir, sir, and sir, and but sir, and sir, and but sir\r\nThe wore s",
+      "greedy_equal": true
+    },
+    {
+      "prompt": "ROMEO:",
+      "cache": false,
+      "seconds": 0.8192345999996178,
+      "tokens_per_second": 58.59127531969767,
+      "sample": "ROMEO: OF SYRARUS.\r\nWhat thell, sir, sir, and sir, and sir, and sir, and sir, and sir, and but s"
+    },
+    {
+      "prompt": "ROMEO:",
+      "cache": true,
+      "seconds": 0.9663514999992913,
+      "tokens_per_second": 49.67136699227476,
+      "sample": "ROMEO: OF SYRARUS.\r\nWhat thell, sir, sir, and sir, and sir, and sir, and sir, and sir, and but s",
+      "greedy_equal": true
+    },
+    {
+      "prompt": "To be",
+      "cache": false,
+      "seconds": 0.8095963000005213,
+      "tokens_per_second": 59.28880850859755,
+      "sample": "To belle sir, and sir, and sir, and sir, and sir, and sir\r\nIf you have sir, and but sir, and but sir, and "
+    },
+    {
+      "prompt": "To be",
+      "cache": true,
+      "seconds": 0.9699512999995932,
+      "tokens_per_second": 49.487020637036245,
+      "sample": "To belle sir, and sir, and sir, and sir, and sir, and sir\r\nIf you have sir, and but sir, and but sir, and ",
+      "greedy_equal": true
+    },
+    {
+      "prompt": "First Citizen:",
+      "cache": false,
+      "seconds": 1.111905100000513,
+      "tokens_per_second": 43.169151755826874,
+      "sample": "First Citizen: your comme\r\nThat here as he sir, and he sir, and but sir, and but sir\r\nThe wore sir, and "
+    },
+    {
+      "prompt": "First Citizen:",
+      "cache": true,
+      "seconds": 0.9611619999996037,
+      "tokens_per_second": 49.93955233355021,
+      "sample": "First Citizen: your comme\r\nThat here as he sir, and he sir, and but sir, and but sir\r\nThe wore sir, and ",
+      "greedy_equal": true
+    }
+  ],
+  "all_equal": true
+}

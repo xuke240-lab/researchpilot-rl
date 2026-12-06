@@ -1,0 +1,13 @@
+seed: 42
+steps: 300
+batch_size: 8
+learning_rate: 0.0006
+warmup_steps: 20
+eval_every: 50
+eval_batches: 8
+model:
+  vocab_size: 384
+  dim: 384
+  layers: 6
+  heads: 6
+  context: 128

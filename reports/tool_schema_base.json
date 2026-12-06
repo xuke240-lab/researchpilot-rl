@@ -1,0 +1,10 @@
+{
+  "schema_valid": 1.0,
+  "name_accuracy": 0.28,
+  "arguments_accuracy": 0.44,
+  "exact": 0.26,
+  "count": 50,
+  "adapter": null,
+  "seconds": 46.16417080000019,
+  "invalid_call_rate": 0.0
+}

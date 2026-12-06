@@ -1,0 +1,27 @@
+{
+  "config": {
+    "seed": 43,
+    "steps": 300,
+    "batch_size": 8,
+    "learning_rate": 0.0006,
+    "warmup_steps": 20,
+    "eval_every": 50,
+    "eval_batches": 8,
+    "model": {
+      "vocab_size": 384,
+      "dim": 384,
+      "layers": 6,
+      "heads": 6,
+      "context": 128
+    }
+  },
+  "device": "cuda",
+  "parameter_count": 10916736,
+  "initial_val_loss": 6.02346795797348,
+  "final_val_loss": 3.2525679767131805,
+  "seconds": 20.947923800000353,
+  "tokens_per_second": 14664.93782071113,
+  "peak_cuda_bytes": 336156672,
+  "corpus_manifest_sha256": "8d84cb0e0afc32e1a1958e6d0c938387fcf999c1a98b1f63560dbf506263762e",
+  "note": "Short educational run; loss decrease is not a general language capability claim."
+}

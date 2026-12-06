@@ -1,0 +1,10 @@
+{
+  "schema_valid": 1.0,
+  "name_accuracy": 1.0,
+  "arguments_accuracy": 0.96,
+  "exact": 0.96,
+  "count": 50,
+  "adapter": "experiments/sft_run01/adapter",
+  "seconds": 76.47020090000001,
+  "invalid_call_rate": 0.0
+}
