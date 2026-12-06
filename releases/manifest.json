@@ -39,6 +39,6 @@
   },
   "eval_sha256": "b88df19c2afb59a6d1631ec4c69876c6a6111c9747afc89333407ce82fe7e48f",
   "public_release_created": false,
-  "code_commit": "Set after implementation commit; source hash below freezes code independently",
+  "code_commit": "b3eadfee563d4587e5318c778f39176a288fb03f",
   "source_tree_sha256": "9256ebb9eb29694a19e85f18bc24a5f8b75d6ffe11b80158a92405cb56fb12ba"
 }
